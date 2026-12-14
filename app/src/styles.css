@@ -722,12 +722,154 @@ select {
 }
 
 /* ==========================================================================
-   5-ZONE TECHNICAL FLOORPLAN TOUR
+   LA CANDELARIA VERIFIED LOCATION SECTION
    ========================================================================== */
-.tour-section {
+.location-section {
   padding: 64px 0 76px;
   background-color: var(--bg);
   border-bottom: 1px solid var(--grid-line);
+}
+
+.swiss-location-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.swiss-location-card,
+.swiss-location-specs {
+  border: 1px solid var(--grid-line);
+  background-color: var(--surface);
+  padding: 28px;
+}
+
+.location-address-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.12;
+  color: var(--ink);
+}
+
+.inline-location-pin {
+  flex: none;
+  margin-top: 5px;
+  color: var(--forest-ink);
+}
+
+.location-lead {
+  margin: 0 0 22px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+  max-width: 60ch;
+}
+
+.location-meta-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 14px 0;
+  border-top: 1px solid var(--grid-line);
+  border-bottom: 1px solid var(--grid-line);
+  margin-bottom: 22px;
+}
+
+.location-meta-cell strong {
+  display: block;
+  margin-top: 4px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.location-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.specs-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--grid-line);
+}
+
+.specs-head strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.specs-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  padding: 16px 0;
+}
+
+.spec-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--grid-line);
+  background-color: var(--bg);
+}
+
+.spec-code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--forest-ink);
+  padding-top: 2px;
+}
+
+.spec-item strong {
+  display: block;
+  font-size: 14.5px;
+  color: var(--ink);
+}
+
+.spec-item p {
+  margin: 3px 0 0;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--ink-muted);
+}
+
+.specs-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  padding-top: 10px;
+  border-top: 1px solid var(--grid-line);
+}
+
+.specs-note + .specs-note {
+  margin-top: 10px;
+}
+
+.specs-note svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--forest-ink);
 }
 
 .swiss-zone-tabs {
@@ -1386,13 +1528,23 @@ select {
   }
 
   .swiss-pricing-grid,
-  .swiss-tour-grid,
+  .swiss-location-grid,
+  .location-meta-strip,
   .swiss-community-grid,
   .swiss-footer-grid,
   .swiss-year-row,
   .swiss-rules-grid,
   .wa-actions {
     grid-template-columns: 1fr;
+  }
+
+  .swiss-location-card,
+  .swiss-location-specs {
+    padding: 20px;
+  }
+
+  .location-actions {
+    flex-direction: column;
   }
 
   .swiss-matrix-row {

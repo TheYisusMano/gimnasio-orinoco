@@ -5,13 +5,12 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useGSAP } from '@gsap/react';
 import Lenis from 'lenis';
 import PricingTabata from './components/PricingTabata';
-import FloorplanTour from './components/FloorplanTour';
+import LocationSection from './components/LocationSection';
 import CommunityFooter from './components/CommunityFooter';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 export default function App() {
-  const [activeZoneId, setActiveZoneId] = useState('actividades');
   const [theme, setTheme] = useState(() => {
     try {
       const saved = window.localStorage.getItem('orinoco-theme');
@@ -88,14 +87,14 @@ export default function App() {
           },
         });
 
-        gsap.from('.swiss-blueprint-panel, .swiss-inspector-panel', {
+        gsap.from('.swiss-location-card, .swiss-location-specs', {
           y: 18,
           duration: 0.5,
           stagger: 0.08,
           ease: 'power2.out',
           immediateRender: false,
           scrollTrigger: {
-            trigger: '.tour-section',
+            trigger: '.location-section',
             start: 'top 84%',
             once: true,
           },
@@ -119,11 +118,6 @@ export default function App() {
     }
   };
 
-  const jumpToTourZone = (zoneId) => {
-    setActiveZoneId(zoneId);
-    scrollToTarget('#recorrido');
-  };
-
   return (
     <div ref={rootRef} className="swiss-shell">
       <header className="swiss-header">
@@ -143,7 +137,7 @@ export default function App() {
           <nav className="swiss-nav" aria-label="Navegación principal">
             <a href="#tarifas" className="swiss-nav-link">Planes $20</a>
             <a href="#tabata" className="swiss-nav-link">Tabata 18:00</a>
-            <a href="#recorrido" className="swiss-nav-link">5 Zonas</a>
+            <a href="#ubicacion" className="swiss-nav-link">La Candelaria</a>
             <a href="#club" className="swiss-nav-link">Comunidad</a>
           </nav>
 
@@ -201,14 +195,14 @@ export default function App() {
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
                 <a
-                  href="#recorrido"
+                  href="#ubicacion"
                   className="btn-swiss-secondary"
                   onClick={(e) => {
                     e.preventDefault();
-                    scrollToTarget('#recorrido');
+                    scrollToTarget('#ubicacion');
                   }}
                 >
-                  Ver plano de 5 zonas
+                  Ver ubicación en La Candelaria
                 </a>
               </div>
 
@@ -241,15 +235,15 @@ export default function App() {
               </div>
               <div className="hero-photo-meta">
                 <span>SALA PRINCIPAL · HIERRO Y MÁQUINAS</span>
-                <span>05 ZONAS ACTIVAS</span>
+                <span>LA CANDELARIA · DESDE 1954</span>
               </div>
             </div>
           </div>
         </section>
 
         <PricingTabata />
-        <FloorplanTour activeZoneId={activeZoneId} onSelectZone={setActiveZoneId} />
-        <CommunityFooter onExploreZones={() => jumpToTourZone('tren-inferior')} />
+        <LocationSection onNavigateWhatsapp={() => scrollToTarget('#whatsapp')} />
+        <CommunityFooter onExploreLocation={() => scrollToTarget('#ubicacion')} />
       </main>
     </div>
   );

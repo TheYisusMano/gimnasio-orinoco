@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { CalendarHeart, MapPin, Pause, Play, ShieldCheck, Volume2, VolumeX } from 'lucide-react';
 
-export default function CommunityFooter({ onExploreZones }) {
+export default function CommunityFooter({ onExploreLocation }) {
   const [playing, setPlaying] = useState(false);
   const [muted, setMuted] = useState(true);
   const videoRef = useRef(null);
@@ -113,8 +113,8 @@ export default function CommunityFooter({ onExploreZones }) {
                   Incluido en tu mensualidad de $20 para guiarte en técnica de barra, máquinas y
                   progresión.
                 </p>
-                <button type="button" className="btn-swiss-secondary is-full" onClick={onExploreZones}>
-                  Ver Tren Inferior en el plano
+                <button type="button" className="btn-swiss-secondary is-full" onClick={onExploreLocation}>
+                  Ver ubicación en La Candelaria
                 </button>
               </div>
             </div>
@@ -137,13 +137,16 @@ export default function CommunityFooter({ onExploreZones }) {
           </div>
 
           <div className="swiss-footer-col">
-            <span className="mono-label">DATOS POR CONFIRMAR</span>
+            <span className="mono-label">UBICACIÓN Y DATOS</span>
             <ul>
               <li>
                 <MapPin size={14} aria-hidden="true" />
-                <span>Dirección, WhatsApp y horarios semanales</span>
+                <span>
+                  Callejón Campo Elías, La Candelaria, Caracas 1011 — Buena dirección en el corazón
+                  de La Candelaria.
+                </span>
               </li>
-              <li>Fotos pendientes: fachada, recepción, tren superior y baños</li>
+              <li>Pendiente por confirmar: WhatsApp, horarios y fotos pendientes.</li>
             </ul>
           </div>
 
@@ -151,7 +154,7 @@ export default function CommunityFooter({ onExploreZones }) {
             <span className="mono-label">ACCESOS</span>
             <nav className="swiss-footer-links" aria-label="Pie de página">
               <a href="#tarifas">Planes $20 / +$5</a>
-              <a href="#recorrido">Plano 5 zonas</a>
+              <a href="#ubicacion">Ubicación La Candelaria</a>
               <a href="#whatsapp">Inscribirme por WhatsApp</a>
             </nav>
           </div>
