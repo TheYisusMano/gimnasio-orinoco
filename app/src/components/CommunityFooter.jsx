@@ -26,54 +26,46 @@ export default function CommunityFooter({ onExploreZones }) {
 
   return (
     <>
-      <div className="seam-band seam-pine-to-terracotta" aria-hidden="true" />
-
-      <section
-        id="club"
-        className="community-section"
-        style={{
-          backgroundImage:
-            "linear-gradient(var(--clay-wash), var(--clay-wash)), url('./assets/plates/terracotta-texture.png')",
-        }}
-        aria-labelledby="community-heading"
-      >
+      <section id="club" className="community-section" aria-labelledby="community-heading">
         <div className="container">
-          <div className="legacy-banner">
-            <p className="legacy-year" aria-label="Año de fundación 1954">1954</p>
-            <div className="legacy-copy">
-              <h2 id="community-heading" className="community-title">
-                Siete décadas de fuerza y comunidad
-              </h2>
-              <p className="community-lead">
-                El gimnasio más antiguo de la zona. Formamos fisicoculturistas y atletas de
-                distintas disciplinas entre pesas clásicas y encuentros como nuestro compartir
-                navideño.
-              </p>
-            </div>
+          <div className="section-bar">
+            <h2 id="community-heading" className="swiss-section-title">
+              Comunidad y sala real desde 1954
+            </h2>
+            <span className="mono-tag">ARCHIVO VERIFICADO DEL CLUB</span>
           </div>
 
-          <div className="community-layout">
-            <div className="community-editorial">
-              <figure className="poster-photo-frame">
+          <div className="swiss-community-grid">
+            <div className="community-left-cell">
+              <div className="swiss-year-row">
+                <span className="swiss-year">1954</span>
+                <p className="swiss-year-lead">
+                  Más de siete décadas entrenando fisicoculturistas, atletas de múltiples
+                  disciplinas y vecinos entre hierro clásico y encuentros como nuestro compartir
+                  navideño.
+                </p>
+              </div>
+
+              <figure className="swiss-gallery-frame">
                 <img
                   src="./assets/source/compartir-navideno.jpg"
-                  alt="Atletas y socios de Gimnasio Orinoco celebrando el compartir navideño sobre el césped verde"
-                  className="community-photo"
-                  loading="lazy"
+                  alt="Atletas y socios de Gimnasio Orinoco celebrando el compartir navideño"
+                  className="swiss-gallery-img"
+                  loading="eager"
                 />
-                <figcaption className="poster-photo-caption">
+                <figcaption className="swiss-gallery-cap">
                   <CalendarHeart size={16} aria-hidden="true" />
                   <span>
-                    Compartir navideño en el salón de actividades · Regla visible en muro: máx. 1h30
-                    por sesión.
+                    Compartir navideño en Área de Actividades · Regla visible en muro: máx. 1h30 por
+                    sesión.
                   </span>
                 </figcaption>
               </figure>
             </div>
 
-            <div className="community-media-col">
-              <div className="deadlift-card">
-                <div className="deadlift-video-shell">
+            <div className="community-right-cell">
+              <div className="swiss-video-panel">
+                <div className="swiss-video-shell">
                   <video
                     ref={videoRef}
                     src="./assets/source/peso-muerto.mp4#t=0.5"
@@ -81,46 +73,47 @@ export default function CommunityFooter({ onExploreZones }) {
                     loop
                     playsInline
                     preload="auto"
-                    className="deadlift-video"
+                    className="swiss-video-el"
                     onPlay={() => setPlaying(true)}
                     onPause={() => setPlaying(false)}
                   />
-                  <div className="deadlift-overlay-controls">
-                    <button type="button" className="deadlift-btn" onClick={togglePlay}>
+                  <div className="swiss-video-controls">
+                    <button type="button" className="vid-btn" onClick={togglePlay}>
                       {playing ? (
                         <>
-                          <Pause size={15} aria-hidden="true" />
+                          <Pause size={14} aria-hidden="true" />
                           <span>Pausar</span>
                         </>
                       ) : (
                         <>
-                          <Play size={15} aria-hidden="true" />
+                          <Play size={14} aria-hidden="true" />
                           <span>Reproducir</span>
                         </>
                       )}
                     </button>
                     <button
                       type="button"
-                      className="deadlift-btn is-square"
+                      className="vid-btn is-icon"
                       onClick={toggleMute}
                       aria-label={muted ? 'Activar audio' : 'Silenciar audio'}
                     >
-                      {muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
+                      {muted ? <VolumeX size={15} /> : <Volume2 size={15} />}
                     </button>
                   </div>
                 </div>
-                <p className="deadlift-caption">
-                  Peso muerto real en zona de Tren Inferior.
-                </p>
+                <p className="swiss-video-cap">Peso muerto real en zona de Tren Inferior.</p>
               </div>
 
-              <div className="carlos-callout">
-                <div className="carlos-header">
+              <div className="swiss-carlos-card">
+                <div className="carlos-top">
                   <ShieldCheck size={18} aria-hidden="true" />
                   <h3>Entrenador Carlos</h3>
                 </div>
-                <p>Guía técnica en barras y máquinas incluida dentro de tu mensualidad de $20.</p>
-                <button type="button" className="carlos-zone-link" onClick={onExploreZones}>
+                <p>
+                  Incluido en tu mensualidad de $20 para guiarte en técnica de barra, máquinas y
+                  progresión.
+                </p>
+                <button type="button" className="btn-swiss-secondary is-full" onClick={onExploreZones}>
                   Ver Tren Inferior en el plano
                 </button>
               </div>
@@ -129,40 +122,38 @@ export default function CommunityFooter({ onExploreZones }) {
         </div>
       </section>
 
-      <footer className="club-footer">
-        <div className="container footer-grid">
-          <div className="footer-brand">
+      <footer className="swiss-footer">
+        <div className="container swiss-footer-grid">
+          <div className="swiss-footer-brand">
             <img
               src="./assets/source/logo-orinoco.png"
               alt="Logo oficial de Gimnasio Orinoco"
-              className="footer-original-logo"
+              className="swiss-footer-logo"
             />
             <div>
-              <p className="footer-title">Gimnasio Orinoco</p>
-              <p className="footer-sub">Desde 1954 · Hierro clásico y comunidad real.</p>
+              <strong>Gimnasio Orinoco</strong>
+              <p>Desde 1954 · Hierro clásico, Tabata 6:00 PM y comunidad real.</p>
             </div>
           </div>
 
-          <div className="footer-info-col">
-            <h3 className="footer-col-heading">Por confirmar</h3>
-            <ul className="footer-pending-list">
+          <div className="swiss-footer-col">
+            <span className="mono-label">DATOS POR CONFIRMAR</span>
+            <ul>
               <li>
-                <MapPin size={15} aria-hidden="true" />
+                <MapPin size={14} aria-hidden="true" />
                 <span>Dirección, WhatsApp y horarios semanales</span>
               </li>
-              <li>
-                <span>Fotos pendientes: fachada, recepción, tren superior y baños</span>
-              </li>
+              <li>Fotos pendientes: fachada, recepción, tren superior y baños</li>
             </ul>
           </div>
 
-          <div className="footer-nav-col">
-            <h3 className="footer-col-heading">Ir a</h3>
-            <div className="footer-links">
+          <div className="swiss-footer-col">
+            <span className="mono-label">ACCESOS</span>
+            <nav className="swiss-footer-links" aria-label="Pie de página">
               <a href="#tarifas">Planes $20 / +$5</a>
-              <a href="#recorrido">Recorrido 5 zonas</a>
-              <a href="#whatsapp">Reservar cupo</a>
-            </div>
+              <a href="#recorrido">Plano 5 zonas</a>
+              <a href="#whatsapp">Inscribirme por WhatsApp</a>
+            </nav>
           </div>
         </div>
       </footer>

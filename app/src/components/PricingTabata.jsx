@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Check, Clock, Copy, MessageCircle, Sparkles, UserCheck } from 'lucide-react';
+import { Check, Clock, Copy, MessageCircle, UserCheck } from 'lucide-react';
 import { CLUB_PLANS, WHATSAPP_DEFAULT_MESSAGE } from '../data/orinocoData';
 
 export default function PricingTabata() {
@@ -25,167 +25,170 @@ export default function PricingTabata() {
   };
 
   return (
-    <section
-      id="tabata"
-      className="paper-section"
-      style={{
-        backgroundImage:
-          "linear-gradient(var(--paper-wash), var(--paper-wash)), url('./assets/plates/paper-texture.png')",
-      }}
-      aria-labelledby="pricing-heading"
-    >
-      <div className="container pricing-grid">
-        <div className="pricing-editorial">
-          <h2 id="pricing-heading" className="pricing-title">
-            Inscríbete hoy desde $20 al mes
+    <section id="tabata" className="pricing-section" aria-labelledby="pricing-heading">
+      <div className="container">
+        <div className="section-bar">
+          <h2 id="pricing-heading" className="swiss-section-title">
+            Tarifas claras e inscripción directa
           </h2>
-          <p className="pricing-intro">
-            El precio más bajo de la zona, con Entrenador Carlos incluido y Tabata todos los días a
-            las 6:00 PM.
-          </p>
-
-          <div id="tarifas" className="tickets-stack">
-            {CLUB_PLANS.map((plan) => (
-              <article
-                key={plan.id}
-                className={`club-ticket ${selectedPlan === plan.id ? 'is-highlighted' : ''}`}
-              >
-                <div className="ticket-price-col">
-                  <span className="ticket-price">{plan.price}</span>
-                  <span className="ticket-period">{plan.period}</span>
-                </div>
-                <div className="ticket-body-col">
-                  <h3 className="ticket-name">{plan.name}</h3>
-                  <p className="ticket-summary">{plan.summary}</p>
-                  <ul className="ticket-bullets">
-                    {plan.bullets.map((b) => (
-                      <li key={b}>
-                        <Check size={14} aria-hidden="true" />
-                        <span>{b}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </article>
-            ))}
-          </div>
-
-          <div className="club-rules-strip">
-            <div className="rule-item">
-              <UserCheck size={18} aria-hidden="true" />
-              <div>
-                <strong>Entrenador Carlos incluido</strong>
-                <p>Guía en sala incluida dentro de los $20.</p>
-              </div>
-            </div>
-            <div className="rule-item">
-              <Clock size={18} aria-hidden="true" />
-              <div>
-                <strong>Regla: 1h30 por sesión</strong>
-                <p>Norma visible en el salón para rotar máquinas.</p>
-              </div>
-            </div>
-          </div>
+          <span className="mono-tag">SIN MATRÍCULA EXTRA · PESAS Y TABATA</span>
         </div>
 
-        <aside id="whatsapp" className="whatsapp-composer" aria-labelledby="wa-composer-title">
-          <div className="composer-header">
-            <Sparkles size={18} aria-hidden="true" />
-            <h3 id="wa-composer-title">Reserva tu cupo por WhatsApp</h3>
-          </div>
-          <p className="composer-subtitle">
-            Elige tu plan y envía tu mensaje en un toque.
-          </p>
+        <div className="swiss-pricing-grid">
+          <div id="tarifas" className="swiss-matrix-stack">
+            {CLUB_PLANS.map((plan, idx) => {
+              const isSelected = selectedPlan === plan.id;
+              return (
+                <article
+                  key={plan.id}
+                  className={`swiss-matrix-row ${isSelected ? 'is-active' : ''}`}
+                >
+                  <div className="matrix-num-col">
+                    <span className="mono-label">PLAN 0{idx + 1}</span>
+                    <div className="matrix-price">{plan.price}</div>
+                    <span className="matrix-period">{plan.period}</span>
+                  </div>
 
-          <div className="composer-field">
-            <span className="field-label">Modalidad</span>
-            <div className="plan-choice-group" role="radiogroup" aria-label="Elegir plan">
-              <button
-                type="button"
-                role="radio"
-                aria-checked={selectedPlan === 'mensualidad'}
-                className={`choice-chip ${selectedPlan === 'mensualidad' ? 'is-selected' : ''}`}
-                onClick={() => setSelectedPlan('mensualidad')}
-              >
-                Mensualidad · $20/mes
-              </button>
-              <button
-                type="button"
-                role="radio"
-                aria-checked={selectedPlan === 'tabata'}
-                className={`choice-chip ${selectedPlan === 'tabata' ? 'is-selected' : ''}`}
-                onClick={() => setSelectedPlan('tabata')}
-              >
-                Club + Tabata 6:00 PM · $25/mes
-              </button>
-              <button
-                type="button"
-                role="radio"
-                aria-checked={selectedPlan === 'visita'}
-                className={`choice-chip ${selectedPlan === 'visita' ? 'is-selected' : ''}`}
-                onClick={() => setSelectedPlan('visita')}
-              >
-                Quiero visitar el gimnasio primero
-              </button>
+                  <div className="matrix-info-col">
+                    <div className="matrix-head">
+                      <h3>{plan.name}</h3>
+                      <button
+                        type="button"
+                        className={`matrix-select-btn ${isSelected ? 'is-selected' : ''}`}
+                        onClick={() => setSelectedPlan(plan.id)}
+                      >
+                        {isSelected ? 'Elegido' : 'Seleccionar'}
+                      </button>
+                    </div>
+                    <p className="matrix-summary">{plan.summary}</p>
+                    <ul className="matrix-bullets">
+                      {plan.bullets.map((b) => (
+                        <li key={b}>
+                          <Check size={14} aria-hidden="true" />
+                          <span>{b}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </article>
+              );
+            })}
+
+            <div className="swiss-rules-grid">
+              <div className="swiss-rule-cell">
+                <UserCheck size={18} aria-hidden="true" />
+                <div>
+                  <strong>Entrenador Carlos incluido</strong>
+                  <p>Acompañamiento técnico dentro de tu mensualidad de $20.</p>
+                </div>
+              </div>
+              <div className="swiss-rule-cell">
+                <Clock size={18} aria-hidden="true" />
+                <div>
+                  <strong>Norma de sala: 1h30</strong>
+                  <p>Tiempo máximo por sesión para mantener las máquinas fluidas.</p>
+                </div>
+              </div>
             </div>
           </div>
 
-          <div className="composer-field">
-            <label htmlFor="athlete-discipline" className="field-label">
-              Objetivo
-            </label>
-            <select
-              id="athlete-discipline"
-              className="composer-input"
-              value={discipline}
-              onChange={(e) => setDiscipline(e.target.value)}
-            >
-              <option value="Fuerza e hipertrofia">Fuerza e hipertrofia</option>
-              <option value="Fisicoculturismo competitivo">Fisicoculturismo competitivo</option>
-              <option value="Preparación atlética general">Preparación atlética general</option>
-              <option value="Tabata 6:00 PM">Tabata 6:00 PM</option>
-            </select>
-          </div>
+          <aside id="whatsapp" className="swiss-wa-card" aria-labelledby="wa-title">
+            <div className="wa-card-top">
+              <span className="mono-label">INSCRIPCIÓN RÁPIDA</span>
+              <h3 id="wa-title">Enviar consulta por WhatsApp</h3>
+            </div>
 
-          <div className="composer-field">
-            <label htmlFor="visitor-name" className="field-label">
-              Tu nombre (opcional)
-            </label>
-            <input
-              id="visitor-name"
-              type="text"
-              className="composer-input"
-              placeholder="Ej. Luis, Mariana..."
-              value={visitorName}
-              onChange={(e) => setVisitorName(e.target.value)}
-            />
-          </div>
+            <div className="wa-field">
+              <span className="wa-label">Modalidad</span>
+              <div className="wa-choice-list" role="radiogroup" aria-label="Elegir modalidad">
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={selectedPlan === 'mensualidad'}
+                  className={`wa-choice ${selectedPlan === 'mensualidad' ? 'is-active' : ''}`}
+                  onClick={() => setSelectedPlan('mensualidad')}
+                >
+                  <span>Mensualidad Libre</span>
+                  <strong>$20/mes</strong>
+                </button>
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={selectedPlan === 'tabata'}
+                  className={`wa-choice ${selectedPlan === 'tabata' ? 'is-active' : ''}`}
+                  onClick={() => setSelectedPlan('tabata')}
+                >
+                  <span>Club + Tabata 6:00 PM</span>
+                  <strong>$25/mes</strong>
+                </button>
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={selectedPlan === 'visita'}
+                  className={`wa-choice ${selectedPlan === 'visita' ? 'is-active' : ''}`}
+                  onClick={() => setSelectedPlan('visita')}
+                >
+                  <span>Visitar instalaciones primero</span>
+                  <strong>Gratis</strong>
+                </button>
+              </div>
+            </div>
 
-          <div className="message-preview-box">
-            <span className="preview-tag">Mensaje listo</span>
-            <p>{composedMessage}</p>
-          </div>
+            <div className="wa-field">
+              <label htmlFor="athlete-discipline" className="wa-label">
+                Objetivo principal
+              </label>
+              <select
+                id="athlete-discipline"
+                className="wa-input"
+                value={discipline}
+                onChange={(e) => setDiscipline(e.target.value)}
+              >
+                <option value="Fuerza e hipertrofia">Fuerza e hipertrofia</option>
+                <option value="Fisicoculturismo competitivo">Fisicoculturismo competitivo</option>
+                <option value="Preparación atlética general">Preparación atlética general</option>
+                <option value="Tabata 6:00 PM">Tabata 6:00 PM</option>
+              </select>
+            </div>
 
-          <div className="composer-actions">
-            <button type="button" className="btn-copy-wa" onClick={handleCopy}>
-              <Copy size={16} aria-hidden="true" />
-              <span>{copied ? 'Copiado' : 'Copiar'}</span>
-            </button>
-            <a
-              href={`https://wa.me/?text=${encodeURIComponent(composedMessage)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-open-wa"
-            >
-              <MessageCircle size={16} aria-hidden="true" />
-              <span>Enviar por WhatsApp</span>
-            </a>
-          </div>
+            <div className="wa-field">
+              <label htmlFor="visitor-name" className="wa-label">
+                Tu nombre (opcional)
+              </label>
+              <input
+                id="visitor-name"
+                type="text"
+                className="wa-input"
+                placeholder="Ej. Luis, Mariana..."
+                value={visitorName}
+                onChange={(e) => setVisitorName(e.target.value)}
+              />
+            </div>
 
-          <p className="composer-honest-note">
-            Número de WhatsApp pendiente de confirmar con el gimnasio.
-          </p>
-        </aside>
+            <div className="wa-preview">
+              <span className="mono-label">MENSAJE LISTO</span>
+              <p>{composedMessage}</p>
+            </div>
+
+            <div className="wa-actions">
+              <button type="button" className="wa-btn-copy" onClick={handleCopy}>
+                <Copy size={15} aria-hidden="true" />
+                <span>{copied ? 'Copiado' : 'Copiar'}</span>
+              </button>
+              <a
+                href={`https://wa.me/?text=${encodeURIComponent(composedMessage)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="wa-btn-send"
+              >
+                <MessageCircle size={15} aria-hidden="true" />
+                <span>Abrir WhatsApp</span>
+              </a>
+            </div>
+
+            <p className="wa-note">Número oficial pendiente de confirmar con el propietario.</p>
+          </aside>
+        </div>
       </div>
     </section>
   );

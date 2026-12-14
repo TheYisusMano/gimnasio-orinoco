@@ -35,7 +35,7 @@ export default function FloorplanTour({ activeZoneId, onSelectZone }) {
       gsap.fromTo(
         panel,
         { y: 8, opacity: 0.72 },
-        { y: 0, opacity: 1, duration: 0.3, ease: 'power2.out' }
+        { y: 0, opacity: 1, duration: 0.28, ease: 'power2.out' }
       );
     }, detailPanelRef);
 
@@ -73,37 +73,26 @@ export default function FloorplanTour({ activeZoneId, onSelectZone }) {
         type="button"
         onClick={() => onSelectZone(r.id)}
         aria-pressed={isActive}
-        className={`croquis-room ${className} ${isActive ? 'is-active' : ''}`}
+        className={`swiss-room ${className} ${isActive ? 'is-active' : ''}`}
       >
-        <span className="croquis-room-code">{r.code}</span>
-        <strong className="croquis-room-name">{r.shortName}</strong>
-        <span className="croquis-room-tag">{r.mobileTag}</span>
+        <span className="swiss-room-code">Z-{r.code}</span>
+        <strong className="swiss-room-name">{r.shortName}</strong>
+        <span className="swiss-room-tag">{r.mobileTag}</span>
       </button>
     );
   };
 
   return (
-    <>
-      <div className="seam-band seam-cream-to-pine" aria-hidden="true" />
-
-      <section
-        id="recorrido"
-        className="tour-section"
-        aria-labelledby="tour-heading"
-      >
-        <div className="container tour-header-row">
-          <div className="tour-heading-block">
-            <h2 id="tour-heading" className="tour-title">
-              Recorre las 5 zonas del club
-            </h2>
-            <p className="tour-lead">
-              Toca cualquier ambiente del plano para conocer dónde entrenas fuerza, pierna y Tabata.
-            </p>
-          </div>
+    <section id="recorrido" className="tour-section" aria-labelledby="tour-heading">
+      <div className="container">
+        <div className="section-bar">
+          <h2 id="tour-heading" className="swiss-section-title">
+            Plano técnico · 5 zonas
+          </h2>
+          <span className="mono-tag">SELECCIONA UN AMBIENTE PARA INSPECCIONAR</span>
         </div>
 
-        {/* Quick zone pills */}
-        <div className="container zone-pills-bar" role="tablist" aria-label="Zonas del gimnasio">
+        <div className="swiss-zone-tabs" role="tablist" aria-label="Zonas del gimnasio">
           {FLOORPLAN_ZONES.map((z) => {
             const isSelected = z.id === zone.id;
             return (
@@ -112,35 +101,35 @@ export default function FloorplanTour({ activeZoneId, onSelectZone }) {
                 type="button"
                 role="tab"
                 aria-selected={isSelected}
-                className={`zone-tab-btn ${isSelected ? 'is-active' : ''}`}
+                className={`swiss-zone-tab ${isSelected ? 'is-active' : ''}`}
                 onClick={() => onSelectZone(z.id)}
               >
-                <span className="zone-tab-code">{z.code}</span>
+                <span className="mono-code">Z-{z.code}</span>
                 <span>{z.shortName}</span>
               </button>
             );
           })}
         </div>
 
-        <div className="container tour-workspace">
-          {/* Interactive floorplan board */}
-          <div className="blueprint-stage">
-            <div className="mobile-croquis-grid" role="group" aria-label="Mapa interactivo de cinco zonas">
-              <div className="croquis-top-row">
+        <div className="swiss-tour-grid">
+          <div className="swiss-blueprint-panel">
+            {/* Mobile clean legible grid */}
+            <div className="swiss-mobile-croquis" role="group" aria-label="Mapa de cinco zonas">
+              <div className="swiss-croquis-top">
                 <button
                   type="button"
                   onClick={() => onSelectZone('banos')}
                   aria-pressed={zone.id === 'banos'}
-                  className={`croquis-room is-bath ${zone.id === 'banos' ? 'is-active' : ''}`}
+                  className={`swiss-room is-bath ${zone.id === 'banos' ? 'is-active' : ''}`}
                 >
-                  <span className="croquis-room-code">05</span>
-                  <strong className="croquis-room-name">Baño 1 · Baño 2</strong>
-                  <span className="croquis-room-tag">Cabinas superiores</span>
+                  <span className="swiss-room-code">Z-05</span>
+                  <strong className="swiss-room-name">Baño 1 · Baño 2</strong>
+                  <span className="swiss-room-tag">Cabinas superiores</span>
                 </button>
               </div>
-              <div className="croquis-main-grid">
+              <div className="swiss-croquis-body">
                 {renderSchematicRoom('actividades', 'is-activities')}
-                <div className="croquis-weights-col">
+                <div className="swiss-croquis-center">
                   {renderSchematicRoom('tren-superior', 'is-upper')}
                   {renderSchematicRoom('tren-inferior', 'is-lower')}
                 </div>
@@ -148,13 +137,13 @@ export default function FloorplanTour({ activeZoneId, onSelectZone }) {
               </div>
             </div>
 
-            <div className="blueprint-frame is-desktop-plan">
+            {/* Desktop CAD drafting plate */}
+            <div className="swiss-cad-wrap">
               <img
                 src="./assets/plates/floorplan-full.png"
                 alt="Plano arquitectónico de las cinco zonas de Gimnasio Orinoco"
-                className="blueprint-img"
+                className="swiss-cad-img"
               />
-
               {FLOORPLAN_ZONES.map((z) => {
                 const isSelected = z.id === zone.id;
                 return (
@@ -163,7 +152,7 @@ export default function FloorplanTour({ activeZoneId, onSelectZone }) {
                     type="button"
                     aria-label={`Seleccionar ${z.name}`}
                     aria-pressed={isSelected}
-                    className={`blueprint-hotspot ${isSelected ? 'is-active' : ''}`}
+                    className={`swiss-hotspot ${isSelected ? 'is-active' : ''}`}
                     style={z.coords}
                     onClick={() => onSelectZone(z.id)}
                   >
@@ -173,71 +162,70 @@ export default function FloorplanTour({ activeZoneId, onSelectZone }) {
               })}
             </div>
 
-            <p className="blueprint-footnote">
-              Mapa real de las cinco áreas del gimnasio.
-            </p>
+            <div className="swiss-cad-footer">
+              <span>PLANO REAL DE PLANTA · ESCALA 5 ZONAS</span>
+              <span>TOCA PARA INSPECCIONAR</span>
+            </div>
           </div>
 
-          {/* Station inspector panel */}
           <aside
             ref={detailPanelRef}
-            className="zone-inspector"
+            className="swiss-inspector-panel"
             aria-live="polite"
             aria-label={`Detalles de ${zone.name}`}
           >
-            <div className="inspector-top">
-              <span className="inspector-step">
+            <div className="inspector-head">
+              <span className="mono-label">
                 ZONA {zone.code} · {activeIndex + 1} / {FLOORPLAN_ZONES.length}
               </span>
-              <div className="inspector-nav">
+              <div className="inspector-stepper">
                 <button
                   type="button"
-                  className="step-btn"
+                  className="stepper-btn"
                   onClick={() => handleStep(-1)}
                   aria-label="Zona anterior"
                 >
-                  <ChevronLeft size={18} aria-hidden="true" />
+                  <ChevronLeft size={17} aria-hidden="true" />
                 </button>
                 <button
                   type="button"
-                  className="step-btn"
+                  className="stepper-btn"
                   onClick={() => handleStep(1)}
                   aria-label="Siguiente zona"
                 >
-                  <ChevronRight size={18} aria-hidden="true" />
+                  <ChevronRight size={17} aria-hidden="true" />
                 </button>
               </div>
             </div>
 
-            <h3 className="inspector-title">{zone.name}</h3>
-            <p className="inspector-role">
+            <h3 className="inspector-heading">{zone.name}</h3>
+            <p className="inspector-meta">
               <Dumbbell size={15} aria-hidden="true" />
               <span>{zone.role}</span>
             </p>
+            <p className="inspector-desc">{zone.summary}</p>
 
-            <p className="inspector-summary">{zone.summary}</p>
-
-            <ul className="inspector-list">
+            <ul className="inspector-bullets">
               {zone.highlights.map((item) => (
                 <li key={item}>{item}</li>
               ))}
             </ul>
 
-            <div className="inspector-media-box">
+            <div className="inspector-media">
               {zone.media.kind === 'image' && (
-                <figure className="media-figure">
+                <figure className="media-fig">
                   <img
                     src={zone.media.src}
                     alt={zone.media.alt}
-                    className="inspector-photo"
-                    loading="lazy"
+                    className="inspector-img"
+                    loading="eager"
                   />
-                  <figcaption className="media-caption">{zone.media.caption}</figcaption>
+                  <figcaption className="media-cap">{zone.media.caption}</figcaption>
                 </figure>
               )}
 
               {zone.media.kind === 'video' && (
-                <div className="inspector-video-wrap">
+                <div className="media-vid-box">
                   <video
                     ref={videoRef}
                     src={`${zone.media.src}#t=0.5`}
@@ -245,54 +233,50 @@ export default function FloorplanTour({ activeZoneId, onSelectZone }) {
                     loop
                     playsInline
                     preload="auto"
-                    className="inspector-video"
+                    className="inspector-vid"
                     onPlay={() => setVideoPlaying(true)}
                     onPause={() => setVideoPlaying(false)}
                   />
-                  <div className="video-controls-bar">
-                    <button
-                      type="button"
-                      className="video-ctrl-btn"
-                      onClick={toggleVideo}
-                    >
+                  <div className="vid-bar">
+                    <button type="button" className="vid-btn" onClick={toggleVideo}>
                       {videoPlaying ? (
                         <>
                           <Pause size={14} aria-hidden="true" />
-                          <span>Pausar video</span>
+                          <span>Pausar</span>
                         </>
                       ) : (
                         <>
                           <Play size={14} aria-hidden="true" />
-                          <span>Ver peso muerto</span>
+                          <span>Reproducir peso muerto</span>
                         </>
                       )}
                     </button>
                     <button
                       type="button"
-                      className="video-ctrl-btn is-icon"
+                      className="vid-btn is-icon"
                       onClick={toggleMute}
-                      aria-label={videoMuted ? 'Activar sonido' : 'Silenciar video'}
+                      aria-label={videoMuted ? 'Activar audio' : 'Silenciar audio'}
                     >
                       {videoMuted ? <VolumeX size={15} /> : <Volume2 size={15} />}
                     </button>
                   </div>
-                  <p className="media-caption">{zone.media.caption}</p>
+                  <p className="media-cap">{zone.media.caption}</p>
                 </div>
               )}
 
               {zone.media.kind === 'placeholder' && (
-                <div className="media-placeholder">
-                  <Camera size={20} aria-hidden="true" />
+                <div className="media-pending">
+                  <Camera size={19} aria-hidden="true" />
                   <div>
-                    <p className="placeholder-title">{zone.media.label}</p>
-                    <p className="placeholder-note">{zone.media.note}</p>
+                    <strong>{zone.media.label}</strong>
+                    <p>{zone.media.note}</p>
                   </div>
                 </div>
               )}
             </div>
           </aside>
         </div>
-      </section>
-    </>
+      </div>
+    </section>
   );
 }

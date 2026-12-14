@@ -1,36 +1,37 @@
-# DESIGN.md — Gimnasio Orinoco
+# DESIGN.md — Gimnasio Orinoco (Propuesta Suizo Técnico / Atlético Minimalista)
 
 ## Mundo Visual y Dirección de Arte
-Cartel impreso analógico de gimnasio clásico (referencia décadas 1954–1980): papel crema envejecido, tinta terracota con textura de grano, ocre cálido para relieve tridimensional y verde pino profundo de salón histórico. Sin modo oscuro por defecto, sin vidrio decorativo ni degradados sobre texto.
+Sistema gráfico suizo técnico y atlético minimalista (rama `propuesta-suizo-tecnico`): retícula estructural expuesta con líneas finas de `1px`, papel mineral claro (`#F5F6F2`), verde bosque (`#18452C`) extraído del laurel del logo oficial e impronta tabular monoespaciada. Cero ornamentos retro, cero bordes rasgados y conversión inmediata sobre el primer pantallazo.
 
-## Tokens de Color
-- `--paper`: `#f6e8d7` (fondo principal de papel cálido)
-- `--paper-card`: `#fff6ea` (tarjetas de boletas y compositor WhatsApp)
-- `--terracotta`: `#ad3d1e` (banda histórica 1954, comunidad y columnas de precio; contraste WCAG AA >= 5.8:1 con texto claro)
-- `--terracotta-btn`: `#a6391b` / hover `#8c2e13` (CTA principal sobre foto)
-- `--ochre`: `#e49a44` (sombras 3D en `ORINOCO` y `1954`, resaltado activo del plano CAD)
-- `--pine`: `#192d21` (botón WhatsApp superior, acento de selección y pie)
-- `--pine-floor`: `#1f3526` (fondo de la mesa arquitectónica del recorrido)
-- `--pine-ink`: `#1e2314` (tinta principal sobre papel crema; contraste > 10:1)
-- `--cream`: `#f5e6d6` (tipografía clara sobre terracota y pino profundo)
+## Tokens de Color (Modo Claro y Modo Oscuro)
+### Modo Claro (Predeterminado)
+- `--bg`: `#f5f6f2` (papel mineral técnico)
+- `--surface`: `#ffffff` (celdas y tarjetas limpias)
+- `--surface-alt`: `#ebede7` (celdas secundarias)
+- `--grid-line`: `#c8cfc4` (divisores de retícula de `1px`)
+- `--ink`: `#111612` (grafito profundo; contraste `> 15:1`)
+- `--ink-muted`: `#475249` (contraste `> 7.5:1`)
+- `--forest`: `#18452c` / hover `#10311e` (verde bosque del emblema; CTA y resaltado activo)
+- `--brick`: `#a63a1e` (acento atlético puntual para insignia de precio `$20`)
 
-## Modo Oscuro (`[data-theme="dark"]`)
-Conmutable desde la cabecera (`Oscuro` / `Claro`, persistido en `localStorage`). Adapta la paleta analógica a una atmósfera nocturna de hierro y pino (`--paper: #171d18`, `--paper-card: #1f2720`, `--terracotta: #8f3016`, `--pine-floor: #131f17`, tinta `--pine-ink: #f3e7d6` y acento `--ochre-soft: #efc27c`), manteniendo las costuras de papel rasgado y contraste `>= 4.5:1`.
+### Modo Oscuro (`[data-theme="dark"]`)
+- `--bg`: `#0e1310`
+- `--surface`: `#141b16`
+- `--surface-alt`: `#1a231d`
+- `--grid-line`: `#2a372e`
+- `--ink`: `#f2f4ee`
+- `--ink-muted`: `#b5c0b6`
+- `--forest`: `#1f6b41` / hover `#298452` (verde bosque nocturno con texto `#ffffff`, contraste `> 6.2:1`)
+- `--brick`: `#c95434`
 
-## Tipografía y Jerarquía (`@fontsource` local)
-- **Display monumental (`ORINOCO`):** `Titan One` (`400`, sombra desplazada ocre + terracota)
-- **Editorial / Subtítulos de sección:** `Bree Serif` (`400`)
-- **Numerales y micro-códigos (`1954`, `ZONA 01`..`05`):** `Barlow Condensed` (`400 / 500 / 700`)
-- **Cuerpo y controles:** `Archivo` (`400 / 600 / 700`), medida máxima de lectura `<= 58ch`–`65ch` en secciones de lectura.
+## Tipografía (`@fontsource` local)
+- **Titulares y Display (`h1`, `h2`):** `Archivo` (`700`) con tracking compacto `-0.03em`
+- **Cuerpo y UI:** `IBM Plex Sans` (`400 / 500 / 600 / 700`)
+- **Datos tabulares, precios, horarios y códigos de zona:** `IBM Plex Mono` (`400 / 500 / 700`)
 
-## Elevación y Ritmo
-- Bordes sólidos de `1.5px` como única declaración de elevación (cero combinación simultánea de borde + sombra difusa).
-- Costuras horizontales de papel rasgado entre bandas (`hero` -> `1954` -> `Recorrido pino` -> `Tarifas crema` -> `Comunidad terracota`).
-- Cero etiquetas *eyebrow/kicker* encima de títulos y cero filas simétricas de tres tarjetas idénticas.
-
-## Activos y Veracidad
-- `public/assets/plates/brand-emblem.png`: versión monocromática en terracota extraída del logo oficial (`assets/source/logo-orinoco.png`) para el encabezado.
-- `public/assets/source/logo-orinoco.png`: logo oficial a color en el pie de página.
-- `public/assets/plates/floorplan-full.png` + `public/assets/source/croquis-orinoco.png`: plano CAD de 5 zonas y vista conmutable al croquis dibujado original.
-- `public/assets/source/compartir-navideno.jpg` y `public/assets/source/peso-muerto.mp4`: contenido audiovisual real del club integrados en el recorrido y en comunidad.
-- Cero testimonios ficticios, dirección ni teléfono inventados; los campos por confirmar se muestran explícitamente como pendientes.
+## Estructura y Orden de Conversión
+1. **Cabecera fija en 1 línea:** Emblema verde bosque + navegación directa (`Planes`, `Tabata 18:00`, `5 Zonas`, `1954`) + conmutador `Oscuro / Claro` + CTA `Inscribirme · $20`.
+2. **Portada asimétrica `7 / 5`:** Oferta directa `$20/mes con Entrenador Carlos incluido` + Tabata 6:00 PM `+$5` + CTA principal + tira técnica tabular (`$20 / mes`, `18:00 Tabata`, `Est. 1954`) junto a fotografía real de sala.
+3. **Tarifas y Reserva WhatsApp:** Tabla técnica de precios y compositor directo de consulta.
+4. **Plano Técnico de 5 Zonas:** Mapa CAD interactivo en escritorio y croquis esquemático legible en celular, con foto real de actividades y video real de peso muerto.
+5. **Legado `1954`, Comunidad y Pie:** Historia verificada, compartir navideño, video de barra olímpica, norma visible de 1h30 y logo oficial a color.

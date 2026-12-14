@@ -1,33 +1,25 @@
 {
   "project": "Gimnasio Orinoco",
+  "proposal": "propuesta-suizo-tecnico",
   "founded": 1954,
   "mode": "persuade-experience",
   "palette": {
-    "paper": "#f6e8d7",
-    "paperCard": "#fff6ea",
-    "terracotta": "#ad3d1e",
-    "terracottaBtn": "#a6391b",
-    "ochre": "#e49a44",
-    "pine": "#192d21",
-    "pineFloor": "#1f3526",
-    "pineInk": "#1e2314",
-    "cream": "#f5e6d6"
+    "bg": "#f5f6f2",
+    "surface": "#ffffff",
+    "surfaceAlt": "#ebede7",
+    "gridLine": "#c8cfc4",
+    "ink": "#111612",
+    "inkMuted": "#475249",
+    "forest": "#18452c",
+    "brick": "#a63a1e"
   },
   "typography": {
-    "display": "Titan One",
-    "editorial": "Bree Serif",
-    "condensed": "Barlow Condensed",
-    "body": "Archivo"
+    "display": "Archivo",
+    "body": "IBM Plex Sans",
+    "mono": "IBM Plex Mono"
   },
   "motion": {
     "libraries": ["gsap", "@gsap/react", "lenis"],
     "reducedMotionRespect": true
-  },
-  "pendingOwnerInputs": [
-    "Número oficial de WhatsApp",
-    "Dirección exacta y foto de fachada",
-    "Horarios completos de apertura",
-    "Fotos de Tren Superior, Recepción y Baños",
-    "Nombres/perfiles de atletas destacados si se desea sumarlos"
-  ]
+  }
 }
