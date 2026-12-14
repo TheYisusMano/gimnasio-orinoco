@@ -16,7 +16,7 @@ import {
   DialogTitle,
 } from '@/components/ui/dialog';
 import EnrollDialog from '@/components/EnrollDialog';
-import FacilityTabs from '@/components/FacilityTabs';
+import LocationMapSection from '@/components/LocationMapSection';
 import PlanComparison from '@/components/PlanComparison';
 import CommunityFaq from '@/components/CommunityFaq';
 import { PLAN_OPTIONS } from '@/data/orinocoData';
@@ -25,7 +25,6 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 export default function App() {
   const [heroPlan, setHeroPlan] = useState('mensualidad');
-  const [activeZoneId, setActiveZoneId] = useState('actividades');
   const [enrollOpen, setEnrollOpen] = useState(false);
   const [enrollPlan, setEnrollPlan] = useState('tabata');
   const [videoOpen, setVideoOpen] = useState(false);
@@ -130,7 +129,7 @@ export default function App() {
 
           <nav className="hidden items-center gap-1 md:flex" aria-label="Navegación principal">
             <Button asChild variant="ghost" size="sm">
-              <a href="#recorrido">5 Zonas</a>
+              <a href="#ubicacion">Ubicación</a>
             </Button>
             <Button asChild variant="ghost" size="sm">
               <a href="#planes">Planes $20</a>
@@ -167,8 +166,8 @@ export default function App() {
 
         {/* Compact mobile quick-links bar so nav stays reachable in 1 line */}
         <div className="flex items-center justify-around border-t border-border px-2 py-1.5 md:hidden">
-          <a href="#recorrido" className="px-2 py-1 text-xs font-semibold text-foreground">
-            5 Zonas
+          <a href="#ubicacion" className="px-2 py-1 text-xs font-semibold text-foreground">
+            Ubicación
           </a>
           <a href="#planes" className="px-2 py-1 text-xs font-semibold text-foreground">
             Planes $20
@@ -250,9 +249,9 @@ export default function App() {
                             type="button"
                             variant="outline"
                             size="lg"
-                            onClick={() => scrollTo('#recorrido')}
+                            onClick={() => scrollTo('#ubicacion')}
                           >
-                            Ver 5 zonas
+                            Ver ubicación
                           </Button>
                         </div>
                       </TabsContent>
@@ -325,8 +324,8 @@ export default function App() {
           </div>
         </section>
 
-        {/* Section 2: Interactive Tabbed 5-Zone Explorer */}
-        <FacilityTabs activeZoneId={activeZoneId} onSelectZone={setActiveZoneId} />
+        {/* Section 2: Verified Location + Real Embedded Google Map in La Candelaria */}
+        <LocationMapSection onOpenEnroll={openEnroll} />
 
         {/* Section 3: Comparison Matrix ($20 vs $25 Tabata) */}
         <PlanComparison onSelectEnroll={openEnroll} />
