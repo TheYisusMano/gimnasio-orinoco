@@ -1,5 +1,10 @@
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 function stripCrossOriginPlugin() {
   return {
@@ -15,6 +20,11 @@ export default defineConfig({
   root: 'app',
   publicDir: '../public',
   base: './',
+  resolve: {
+    alias: {
+      '@': path.resolve(__dirname, 'app/src'),
+    },
+  },
   server: {
     host: '127.0.0.1',
     port: 5180,
@@ -25,7 +35,7 @@ export default defineConfig({
     port: 5180,
     strictPort: true,
   },
-  plugins: [react(), stripCrossOriginPlugin()],
+  plugins: [tailwindcss(), react(), stripCrossOriginPlugin()],
   build: {
     outDir: '..',
     emptyOutDir: false,

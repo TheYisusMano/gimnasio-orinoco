@@ -1,132 +1,171 @@
+export const PLAN_OPTIONS = [
+  {
+    id: 'mensualidad',
+    shortTitle: 'Mensualidad · $20',
+    title: 'Mensualidad Libre',
+    price: '$20',
+    period: '/ mes',
+    badge: 'Más económico de la zona',
+    summary:
+      'Acceso completo a máquinas de tren superior, tren inferior y pesas clásicas de hierro con guía de Carlos.',
+    perks: [
+      'Entrenador Carlos incluido en sala',
+      'Múltiples máquinas y pesas libres',
+      'Norma de sala: máx. 1h30 por sesión',
+    ],
+  },
+  {
+    id: 'tabata',
+    shortTitle: 'Club + Tabata · $25',
+    title: 'Mensualidad + Tabata 6:00 PM',
+    price: '$25',
+    period: '/ mes ($20 + $5)',
+    badge: 'Plan completo',
+    summary:
+      'Todo el acceso de pesas y entrenador más la clase diaria de alta intensidad a las 6:00 PM en el área verde.',
+    perks: [
+      'Todo lo incluido en la mensualidad de $20',
+      'Clase Tabata todos los días a las 6:00 PM (+$5)',
+      'Ideal para resistencia, potencia y definición',
+    ],
+  },
+];
+
+export const COMPARISON_ROWS = [
+  {
+    feature: 'Máquinas de tren superior, inferior y pesas de hierro',
+    libre: true,
+    tabata: true,
+  },
+  {
+    feature: 'Entrenador Carlos incluido sin cargo adicional',
+    libre: true,
+    tabata: true,
+  },
+  {
+    feature: 'Preparación para fisicoculturismo y otras disciplinas',
+    libre: true,
+    tabata: true,
+  },
+  {
+    feature: 'Clase Tabata todos los días a las 6:00 PM',
+    libre: false,
+    tabata: true,
+  },
+  {
+    feature: 'Participación en comunidad y compartir navideño',
+    libre: true,
+    tabata: true,
+  },
+];
+
 export const FLOORPLAN_ZONES = [
   {
     id: 'actividades',
     code: '01',
     name: 'Área de Actividades',
     shortName: 'Actividades',
-    mobileTag: 'Tabata 6 PM · Césped',
-    role: 'Césped verde · Tabata diario 6:00 PM',
-    summary: 'Zona de césped para Tabata a las 6:00 PM, funcional y dinámicas del club.',
-    highlights: [
-      'Tabata dirigido todos los días 6:00 PM (+$5/mes)',
-      'Sede de encuentros como el compartir navideño',
-    ],
+    subtitle: 'Césped verde · Tabata diario 6:00 PM',
+    summary:
+      'Franja izquierda completa equipada con césped sintético verde para Tabata todos los días a las 6:00 PM, funcional y reuniones del club.',
+    tags: ['Tabata 6:00 PM (+$5)', 'Césped verde', 'Compartir navideño'],
     media: {
       kind: 'image',
       src: './assets/source/compartir-navideno.jpg',
       alt: 'Comunidad del Gimnasio Orinoco reunida en el área de actividades durante el compartir navideño',
-      caption: 'Compartir navideño en el Área de Actividades',
+      caption: 'Foto real · Compartir navideño en el Área de Actividades',
     },
-    coords: { left: '8.2%', top: '27.5%', width: '22.2%', height: '62.5%' },
   },
   {
     id: 'tren-superior',
     code: '02',
     name: 'Tren Superior y Pesas',
     shortName: 'Tren Superior',
-    mobileTag: 'Máquinas · Mancuernas',
-    role: 'Torso, hipertrofia y hierro clásico',
-    summary: 'Poleas, bancos y mancuernas de hierro clásico para pecho, espalda y hombro.',
-    highlights: [
-      'Múltiples máquinas y bancos regulables',
-      'Asesoría directa del Entrenador Carlos',
-    ],
+    subtitle: 'Hipertrofia, poleas y mancuernas',
+    summary:
+      'Nave central superior dedicada al trabajo de pecho, espalda, hombro y brazos con máquinas guiadas, bancos y mancuernas de hierro clásico.',
+    tags: ['Múltiples máquinas', 'Mancuernas clásicas', 'Guía de Carlos'],
     media: {
       kind: 'placeholder',
       label: 'Tren Superior y Pesas',
-      note: 'Foto real por agregar.',
+      note: 'Foto real por agregar — envíanos una foto de esta nave para mostrar tus máquinas aquí.',
     },
-    coords: { left: '31.5%', top: '27.5%', width: '44%', height: '27%' },
   },
   {
     id: 'tren-inferior',
     code: '03',
     name: 'Tren Inferior y Pesas',
     shortName: 'Tren Inferior',
-    mobileTag: 'Barras · Sentadilla',
-    role: 'Pierna, fuerza base y barras olímpicas',
-    summary: 'Racks, prensa, barras olímpicas y discos de hierro para fuerza y pierna.',
-    highlights: [
-      'Zona de peso muerto y sentadilla libre',
-      'Base para culturistas y atletas de varias disciplinas',
-    ],
+    subtitle: 'Fuerza base, barras olímpicas y pierna',
+    summary:
+      'Bloque central inferior orientado a pierna, sentadilla, prensa y peso muerto con discos de hierro fundido para atletas y culturistas.',
+    tags: ['Peso muerto', 'Sentadilla y prensa', 'Hierro fundido'],
     media: {
       kind: 'video',
       src: './assets/source/peso-muerto.mp4',
-      caption: 'Peso muerto real en zona de Tren Inferior',
+      caption: 'Video real · Levantamiento de peso muerto en sala de Tren Inferior',
     },
-    coords: { left: '31.5%', top: '61.5%', width: '44%', height: '28.5%' },
   },
   {
     id: 'recepcion',
     code: '04',
-    name: 'Recepción',
+    name: 'Recepción y Acceso',
     shortName: 'Recepción',
-    mobileTag: 'Ingreso · Registro',
-    role: 'Bienvenida e inscripciones',
-    summary: 'Registro de mensualidades ($20), cupos Tabata y bienvenida con Carlos.',
-    highlights: [
-      'Inscripción rápida y control de regla de 1h30',
-      'Orientación inicial para nuevos atletas',
-    ],
+    subtitle: 'Inscripciones $20 y orientación inicial',
+    summary:
+      'Entrada del club en el ala derecha: registro de mensualidades económicas, coordinación de cupo para Tabata y bienvenida con el entrenador.',
+    tags: ['Mensualidad $20', 'Control 1h30', 'Atención directa'],
     media: {
       kind: 'placeholder',
       label: 'Recepción y Fachada',
-      note: 'Foto real por agregar.',
+      note: 'Foto real de fachada y mostrador pendiente de envío.',
     },
-    coords: { left: '76.2%', top: '27.5%', width: '16.5%', height: '46.5%' },
   },
   {
     id: 'banos',
     code: '05',
     name: 'Baños',
     shortName: 'Baños (x2)',
-    mobileTag: '2 sanitarios',
-    role: 'Dos cabinas independientes',
-    summary: 'Dos baños individuales en la cabecera superior del salón.',
-    highlights: [
-      'Acceso directo desde el salón principal',
-      'Ubicación fiel al croquis original',
-    ],
+    subtitle: 'Dos sanitarios independientes',
+    summary:
+      'Dos módulos sanitarios ubicados en la parte superior izquierda, con acceso inmediato desde el salón de actividades y zona de máquinas.',
+    tags: ['2 cabinas', 'Acceso directo'],
     media: {
       kind: 'placeholder',
       label: 'Baños (x2)',
-      note: 'Espacio señalizado según el croquis original.',
+      note: 'Ubicación verificada en el croquis original; fotos pendientes.',
     },
-    coords: { left: '24%', top: '12.5%', width: '31.2%', height: '14%' },
   },
 ];
 
-export const CLUB_PLANS = [
+export const CLUB_FAQ = [
   {
-    id: 'mensualidad',
-    name: 'Mensualidad Libre',
-    price: '$20',
-    period: 'al mes',
-    summary: 'Acceso total a máquinas y pesas clásicas con el Entrenador Carlos incluido.',
-    bullets: [
-      'Entrenador Carlos incluido en sala',
-      'Regla del club: máximo 1h30 por sesión',
-    ],
+    id: 'carlos',
+    q: '¿El Entrenador Carlos se paga aparte de los $20?',
+    a: 'No. Tu mensualidad de $20 incluye la guía técnica del Entrenador Carlos directamente en sala, además del acceso a múltiples máquinas y pesas clásicas.',
   },
   {
     id: 'tabata',
-    name: 'Plus Tabata 6:00 PM',
-    price: '+$5',
-    period: '$25/mes en total',
-    summary: 'Clase diaria de alta intensidad sobre el césped del Área de Actividades.',
-    bullets: [
-      'Todos los días · 6:00 PM en punto',
-      'Para fisicoculturistas y atletas de cualquier disciplina',
-    ],
+    q: '¿Cómo funciona la clase Tabata de las 6:00 PM?',
+    a: 'Se realiza todos los días puntualmente a las 6:00 PM sobre el césped verde del Área de Actividades. Cuesta solo +$5 mensuales adicionales sobre la mensualidad ($25 en total).',
+  },
+  {
+    id: 'regla',
+    q: '¿Por qué hay un máximo de 1 hora y media por sesión?',
+    a: 'Es una norma visible en las paredes del club («Sin excepción el tiempo máximo de entrenamiento es de una hora y media») para asegurar que todos puedan usar las barras y máquinas con fluidez.',
+  },
+  {
+    id: 'pendientes',
+    q: '¿Dónde queda exactamente y qué datos faltan por confirmar?',
+    a: 'Nos encontramos en una excelente dirección en La Candelaria: Callejón Campo Elías, Parroquia La Candelaria, Caracas 1011. Solo quedan por confirmar el número de WhatsApp, el horario semanal y las fotos de fachada, recepción, tren superior y baños.',
   },
 ];
 
-export const WHATSAPP_DEFAULT_MESSAGE = {
+export const WHATSAPP_MESSAGES = {
   mensualidad:
-    'Hola Gimnasio Orinoco, quiero inscribirme en la mensualidad de $20 con el Entrenador Carlos.',
+    'Hola Gimnasio Orinoco, quiero inscribirme en la mensualidad de $20/mes con el Entrenador Carlos incluido.',
   tabata:
-    'Hola Gimnasio Orinoco, me interesa la mensualidad de $20 + $5 de Tabata 6:00 PM ($25 total).',
+    'Hola Gimnasio Orinoco, quiero inscribirme en el plan completo ($25/mes: mensualidad + Tabata diario 6:00 PM).',
   visita:
-    'Hola Gimnasio Orinoco, quiero conocer el gimnasio y consultar horarios.',
+    'Hola Gimnasio Orinoco, quiero coordinar una visita para conocer las instalaciones y horarios.',
 };
