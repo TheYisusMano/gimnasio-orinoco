@@ -1,27 +1,4 @@
-import { ArrowUpRight, Check, Clock, MapPin } from 'lucide-react';
-
-const CLUB_SPACES = [
-  {
-    code: '01',
-    area: 'Área de Actividades',
-    detail: 'Césped verde para Tabata diario 6:00 PM (+$5) y compartir navideño.',
-  },
-  {
-    code: '02',
-    area: 'Tren Superior y Pesas',
-    detail: 'Múltiples máquinas guiadas, bancos y mancuernas de hierro clásico.',
-  },
-  {
-    code: '03',
-    area: 'Tren Inferior y Pesas',
-    detail: 'Barras olímpicas, racks, sentadilla, prensa y discos de hierro fundido.',
-  },
-  {
-    code: '04',
-    area: 'Guía en sala',
-    detail: 'Entrenador Carlos incluido dentro de tu mensualidad de $20/mes.',
-  },
-];
+import { ArrowUpRight, MapPin } from 'lucide-react';
 
 export default function LocationSection({ onNavigateWhatsapp }) {
   return (
@@ -82,37 +59,16 @@ export default function LocationSection({ onNavigateWhatsapp }) {
             </div>
           </div>
 
-          <aside className="swiss-location-specs" aria-label="Equipamiento disponible en la sede">
-            <div className="specs-head">
-              <strong>Qué encuentras al llegar</strong>
-              <span className="mono-tag">4 PUNTOS CLAVE</span>
-            </div>
-
-            <ul className="specs-list">
-              {CLUB_SPACES.map((item) => (
-                <li key={item.code} className="spec-item">
-                  <span className="spec-code">{item.code}</span>
-                  <div>
-                    <strong>{item.area}</strong>
-                    <p>{item.detail}</p>
-                  </div>
-                </li>
-              ))}
-            </ul>
-
-            <div className="specs-note">
-              <Clock size={16} aria-hidden="true" />
-              <span>
-                Tabata todos los días a las <strong>6:00 PM</strong> · Baños y recepción disponibles
-                al ingreso.
-              </span>
-            </div>
-
-            <div className="specs-note is-check">
-              <Check size={16} aria-hidden="true" />
-              <span>
-                El gimnasio más antiguo (desde 1954) y más económico de La Candelaria.
-              </span>
+          <aside className="swiss-location-map-panel" aria-label="Mapa de ubicación en La Candelaria">
+            <iframe
+              title="Mapa de Gimnasio Orinoco en Callejón Campo Elías, La Candelaria, Caracas"
+              src="https://maps.google.com/maps?q=10.5050106,-66.903668&z=17&output=embed"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="swiss-google-map"
+            />
+            <div className="swiss-map-footer">
+              <span>CALLEJÓN CAMPO ELÍAS · LA CANDELARIA</span>
+              <span>CARACAS 1011 · DESDE 1954</span>
             </div>
           </aside>
         </div>

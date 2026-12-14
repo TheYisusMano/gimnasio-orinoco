@@ -87,7 +87,7 @@ export default function App() {
           },
         });
 
-        gsap.from('.swiss-location-card, .swiss-location-specs', {
+        gsap.from('.swiss-location-card, .swiss-location-map-panel', {
           y: 18,
           duration: 0.5,
           stagger: 0.08,
