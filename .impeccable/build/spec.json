@@ -1,0 +1,1221 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-12-13T23:29:54.804Z",
+  "comp": ".impeccable/mocks/comp-v3.png",
+  "warnings": [
+    "region brand-emblem: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region hero-photo: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region floorplan-peek: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+  ],
+  "uncoveredInkCells": [
+    "D0",
+    "E7"
+  ],
+  "compSize": {
+    "width": 1344,
+    "height": 756
+  },
+  "aspect": 1.7778,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#c14e2e",
+      "coverage": 0.3081
+    },
+    {
+      "hex": "#f4e6d7",
+      "coverage": 0.2735
+    },
+    {
+      "hex": "#a6967a",
+      "coverage": 0.2198
+    },
+    {
+      "hex": "#2a3624",
+      "coverage": 0.1183
+    },
+    {
+      "hex": "#131710",
+      "coverage": 0.0803
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0417,
+      "strength": 0.3072
+    },
+    {
+      "y": 0.0833,
+      "strength": 0.2537
+    },
+    {
+      "y": 0.125,
+      "strength": 0.8309
+    },
+    {
+      "y": 0.3194,
+      "strength": 0.2323
+    },
+    {
+      "y": 0.3611,
+      "strength": 0.2178
+    },
+    {
+      "y": 0.4167,
+      "strength": 0.3636
+    },
+    {
+      "y": 0.4583,
+      "strength": 0.211
+    },
+    {
+      "y": 0.6667,
+      "strength": 0.9569
+    },
+    {
+      "y": 0.7222,
+      "strength": 0.3095
+    },
+    {
+      "y": 0.9306,
+      "strength": 0.5952
+    },
+    {
+      "y": 0.9722,
+      "strength": 0.8585
+    }
+  ],
+  "regions": [
+    {
+      "id": "paper-texture",
+      "kind": "texture",
+      "note": "warm aged cream paper surface texture of the top bar",
+      "grid": null,
+      "box": {
+        "x": 0.0268,
+        "y": 0.0185,
+        "w": 0.1339,
+        "h": 0.0635
+      },
+      "px": {
+        "x": 36,
+        "y": 14,
+        "w": 180,
+        "h": 48
+      },
+      "aspect": 3.75,
+      "palette": [
+        {
+          "hex": "#f6e8d7",
+          "coverage": 1
+        }
+      ],
+      "detail": {
+        "energy": 2.4028
+      },
+      "medium": "raster",
+      "plate": "assets/plates/paper-texture.png",
+      "text": null
+    },
+    {
+      "id": "brand-emblem",
+      "kind": "plate",
+      "note": "monochrome terracotta barbell and laurel emblem of Gimnasio Orinoco",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.2232,
+        "y": 0.0185,
+        "w": 0.0476,
+        "h": 0.0767
+      },
+      "px": {
+        "x": 300,
+        "y": 14,
+        "w": 64,
+        "h": 58
+      },
+      "aspect": 1.1034,
+      "palette": [
+        {
+          "hex": "#f8e8d8",
+          "coverage": 0.818
+        },
+        {
+          "hex": "#9b4c35",
+          "coverage": 0.0733
+        },
+        {
+          "hex": "#d59c89",
+          "coverage": 0.0591
+        },
+        {
+          "hex": "#f2c8b4",
+          "coverage": 0.0307
+        },
+        {
+          "hex": "#d47e68",
+          "coverage": 0.0189
+        }
+      ],
+      "detail": {
+        "energy": 11.4468
+      },
+      "medium": "raster",
+      "plate": "assets/plates/brand-emblem.png",
+      "text": null
+    },
+    {
+      "id": "brand-wordmark",
+      "kind": "text",
+      "note": "stacked bold terracotta wordmark Gimnasio Orinoco",
+      "grid": null,
+      "box": {
+        "x": 0.2693,
+        "y": 0.0304,
+        "w": 0.0714,
+        "h": 0.0556
+      },
+      "px": {
+        "x": 362,
+        "y": 23,
+        "w": 96,
+        "h": 42
+      },
+      "aspect": 2.2857,
+      "palette": [
+        {
+          "hex": "#f8e7d7",
+          "coverage": 0.6481
+        },
+        {
+          "hex": "#b35033",
+          "coverage": 0.1921
+        },
+        {
+          "hex": "#b36c54",
+          "coverage": 0.0903
+        },
+        {
+          "hex": "#ebb9a5",
+          "coverage": 0.037
+        },
+        {
+          "hex": "#c7937e",
+          "coverage": 0.0324
+        }
+      ],
+      "detail": {
+        "energy": 23.8346
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 15,
+          "capHeightPx": 16,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6215,
+          "advTall": 0.2486,
+          "advX": 0.6234,
+          "gap": 0.0625,
+          "xRatio": 0.7335,
+          "stemW": 0.2403,
+          "contrast": 1.0489,
+          "serif": 0.5014,
+          "densTall": 0.8138,
+          "densX": 0.7192,
+          "weight": 0.8138
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "nav-club",
+      "kind": "control",
+      "note": "bordered rectangular nav button EL CLUB",
+      "grid": null,
+      "reviewGroup": "header-nav",
+      "box": {
+        "x": 0.3824,
+        "y": 0.041,
+        "w": 0.0461,
+        "h": 0.0357
+      },
+      "px": {
+        "x": 514,
+        "y": 31,
+        "w": 62,
+        "h": 27
+      },
+      "aspect": 2.2963,
+      "palette": [
+        {
+          "hex": "#f8e8d7",
+          "coverage": 0.7725
+        },
+        {
+          "hex": "#dfb9a9",
+          "coverage": 0.164
+        },
+        {
+          "hex": "#b47461",
+          "coverage": 0.0476
+        },
+        {
+          "hex": "#8d5d3d",
+          "coverage": 0.0159
+        }
+      ],
+      "detail": {
+        "energy": 18.1478
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-recorrido",
+      "kind": "control",
+      "note": "bordered rectangular nav button RECORRIDO",
+      "grid": null,
+      "reviewGroup": "header-nav",
+      "box": {
+        "x": 0.4345,
+        "y": 0.041,
+        "w": 0.061,
+        "h": 0.0357
+      },
+      "px": {
+        "x": 584,
+        "y": 31,
+        "w": 82,
+        "h": 27
+      },
+      "aspect": 3.037,
+      "palette": [
+        {
+          "hex": "#f7e7d6",
+          "coverage": 0.7183
+        },
+        {
+          "hex": "#e2bba8",
+          "coverage": 0.1944
+        },
+        {
+          "hex": "#a56753",
+          "coverage": 0.0476
+        },
+        {
+          "hex": "#d49c82",
+          "coverage": 0.0317
+        },
+        {
+          "hex": "#906848",
+          "coverage": 0.0079
+        }
+      ],
+      "detail": {
+        "energy": 25.4863
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-tabata",
+      "kind": "control",
+      "note": "bordered rectangular nav button TABATA 6 PM",
+      "grid": null,
+      "reviewGroup": "header-nav",
+      "box": {
+        "x": 0.5015,
+        "y": 0.041,
+        "w": 0.061,
+        "h": 0.0357
+      },
+      "px": {
+        "x": 674,
+        "y": 31,
+        "w": 82,
+        "h": 27
+      },
+      "aspect": 3.037,
+      "palette": [
+        {
+          "hex": "#f8e7d7",
+          "coverage": 0.7171
+        },
+        {
+          "hex": "#e1bba9",
+          "coverage": 0.1833
+        },
+        {
+          "hex": "#9b5e45",
+          "coverage": 0.0916
+        },
+        {
+          "hex": "#a88868",
+          "coverage": 0.004
+        },
+        {
+          "hex": "#c87868",
+          "coverage": 0.004
+        }
+      ],
+      "detail": {
+        "energy": 23.4314
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-tarifas",
+      "kind": "control",
+      "note": "bordered rectangular nav button TARIFAS",
+      "grid": null,
+      "reviewGroup": "header-nav",
+      "box": {
+        "x": 0.5685,
+        "y": 0.041,
+        "w": 0.0461,
+        "h": 0.0357
+      },
+      "px": {
+        "x": 764,
+        "y": 31,
+        "w": 62,
+        "h": 27
+      },
+      "aspect": 2.2963,
+      "palette": [
+        {
+          "hex": "#f7e7d7",
+          "coverage": 0.7249
+        },
+        {
+          "hex": "#debcab",
+          "coverage": 0.1587
+        },
+        {
+          "hex": "#a36b55",
+          "coverage": 0.1005
+        },
+        {
+          "hex": "#e09880",
+          "coverage": 0.0106
+        },
+        {
+          "hex": "#a88868",
+          "coverage": 0.0053
+        }
+      ],
+      "detail": {
+        "energy": 17.8173
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-whatsapp",
+      "kind": "control",
+      "note": "solid deep forest green WhatsApp button in header",
+      "grid": null,
+      "box": {
+        "x": 0.7054,
+        "y": 0.0384,
+        "w": 0.061,
+        "h": 0.041
+      },
+      "px": {
+        "x": 948,
+        "y": 29,
+        "w": 82,
+        "h": 31
+      },
+      "aspect": 2.6452,
+      "palette": [
+        {
+          "hex": "#192d21",
+          "coverage": 0.6634
+        },
+        {
+          "hex": "#edecdc",
+          "coverage": 0.1782
+        },
+        {
+          "hex": "#939888",
+          "coverage": 0.1155
+        },
+        {
+          "hex": "#183111",
+          "coverage": 0.0231
+        },
+        {
+          "hex": "#636d5d",
+          "coverage": 0.0198
+        }
+      ],
+      "detail": {
+        "energy": 25.2361
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "hero-photo",
+      "kind": "image",
+      "note": "wide 35mm sunlit analog photograph of athletes training on green turf inside classic iron gym",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0,
+        "y": 0.1085,
+        "w": 1,
+        "h": 0.5476
+      },
+      "px": {
+        "x": 0,
+        "y": 82,
+        "w": 1344,
+        "h": 414
+      },
+      "aspect": 3.2464,
+      "palette": [
+        {
+          "hex": "#a6957a",
+          "coverage": 0.4154
+        },
+        {
+          "hex": "#202418",
+          "coverage": 0.2212
+        },
+        {
+          "hex": "#f1e6d8",
+          "coverage": 0.1938
+        },
+        {
+          "hex": "#6c644a",
+          "coverage": 0.0863
+        },
+        {
+          "hex": "#c8bca9",
+          "coverage": 0.0833
+        }
+      ],
+      "detail": {
+        "energy": 47.0502
+      },
+      "medium": "raster",
+      "plate": "assets/plates/hero-photo.png",
+      "text": null
+    },
+    {
+      "id": "hero-since",
+      "kind": "text",
+      "note": "tracked dark label DESDE 1954 above hero title",
+      "grid": null,
+      "box": {
+        "x": 0.4643,
+        "y": 0.164,
+        "w": 0.0729,
+        "h": 0.0265
+      },
+      "px": {
+        "x": 624,
+        "y": 124,
+        "w": 98,
+        "h": 20
+      },
+      "aspect": 4.9,
+      "palette": [
+        {
+          "hex": "#aa9a7c",
+          "coverage": 0.7749
+        },
+        {
+          "hex": "#272710",
+          "coverage": 0.1126
+        },
+        {
+          "hex": "#69634e",
+          "coverage": 0.1082
+        },
+        {
+          "hex": "#c8b8a8",
+          "coverage": 0.0043
+        }
+      ],
+      "detail": {
+        "energy": 23.5104
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 9,
+          "capHeightPx": 10.4,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": 0.7031,
+          "advTall": 0.7031,
+          "advX": null,
+          "gap": 0.2557,
+          "xRatio": null,
+          "stemW": 0.2148,
+          "contrast": 1.1446,
+          "serif": null,
+          "densTall": 0.6153,
+          "densX": null,
+          "weight": 0.6153
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "hero-title",
+      "kind": "text",
+      "note": "bold cream retro display heading ORINOCO with warm shadow",
+      "grid": null,
+      "box": {
+        "x": 0.311,
+        "y": 0.2011,
+        "w": 0.378,
+        "h": 0.1402
+      },
+      "px": {
+        "x": 418,
+        "y": 152,
+        "w": 508,
+        "h": 106
+      },
+      "aspect": 4.7925,
+      "palette": [
+        {
+          "hex": "#f5e6d6",
+          "coverage": 0.5316
+        },
+        {
+          "hex": "#baa789",
+          "coverage": 0.2381
+        },
+        {
+          "hex": "#e49a44",
+          "coverage": 0.0813
+        },
+        {
+          "hex": "#b84c29",
+          "coverage": 0.077
+        },
+        {
+          "hex": "#a95638",
+          "coverage": 0.0721
+        }
+      ],
+      "detail": {
+        "energy": 45.0436
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 3,
+          "capHeightPx": 77.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 1.6894,
+          "advTall": 1.6894,
+          "advX": null,
+          "gap": 0.0645,
+          "xRatio": 0.3229,
+          "stemW": 0.1877,
+          "contrast": 1.2641,
+          "serif": null,
+          "densTall": 0.4124,
+          "densX": null,
+          "weight": 0.4124
+        },
+        "widthClass": "wide",
+        "weightClass": "regular",
+        "chosen": {
+          "family": "Norican",
+          "weight": 400,
+          "fontSizePx": 104,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 3,
+            "capHeightPx": 78.5,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 2.1273,
+            "advTall": 2.1273,
+            "advX": null,
+            "gap": 0.0764,
+            "xRatio": 0.8026,
+            "stemW": 0.144,
+            "contrast": 1.2804,
+            "serif": null,
+            "densTall": 0.3735,
+            "densX": null,
+            "weight": 0.3735
+          },
+          "stamp": "9eca7cc13ff7"
+        }
+      }
+    },
+    {
+      "id": "hero-subcopy",
+      "kind": "text",
+      "note": "crisp cream two-line promise about classic iron, Coach Carlos and Tabata 6:00 PM from $20/mo",
+      "grid": null,
+      "box": {
+        "x": 0.2292,
+        "y": 0.5146,
+        "w": 0.2455,
+        "h": 0.0556
+      },
+      "px": {
+        "x": 308,
+        "y": 389,
+        "w": 330,
+        "h": 42
+      },
+      "aspect": 7.8571,
+      "palette": [
+        {
+          "hex": "#37422a",
+          "coverage": 0.6546
+        },
+        {
+          "hex": "#6f7351",
+          "coverage": 0.1216
+        },
+        {
+          "hex": "#e5e6ce",
+          "coverage": 0.1082
+        },
+        {
+          "hex": "#b5b5a0",
+          "coverage": 0.0929
+        },
+        {
+          "hex": "#919175",
+          "coverage": 0.0227
+        }
+      ],
+      "detail": {
+        "energy": 61.4249
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 66,
+          "capHeightPx": 13.2,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5008,
+          "advTall": 0.6123,
+          "advX": 0.4674,
+          "gap": 0.0875,
+          "xRatio": 0.6444,
+          "stemW": 0.1624,
+          "contrast": 1.05,
+          "serif": 1.9511,
+          "densTall": 0.5569,
+          "densX": 0.6144,
+          "weight": 0.5569
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "hero-cta",
+      "kind": "control",
+      "note": "solid burnt terracotta primary button Escribir por WhatsApp",
+      "grid": null,
+      "box": {
+        "x": 0.2299,
+        "y": 0.5873,
+        "w": 0.1116,
+        "h": 0.041
+      },
+      "px": {
+        "x": 309,
+        "y": 444,
+        "w": 150,
+        "h": 31
+      },
+      "aspect": 4.8387,
+      "palette": [
+        {
+          "hex": "#bd4c2c",
+          "coverage": 0.6583
+        },
+        {
+          "hex": "#9e5638",
+          "coverage": 0.1409
+        },
+        {
+          "hex": "#56633c",
+          "coverage": 0.0714
+        },
+        {
+          "hex": "#d38d76",
+          "coverage": 0.0695
+        },
+        {
+          "hex": "#f6dac6",
+          "coverage": 0.0598
+        }
+      ],
+      "detail": {
+        "energy": 19.7136
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "terracotta-texture",
+      "kind": "texture",
+      "note": "burnt terracotta matte paper texture of the 1954 story band",
+      "grid": null,
+      "box": {
+        "x": 0.0268,
+        "y": 0.7143,
+        "w": 0.1339,
+        "h": 0.1587
+      },
+      "px": {
+        "x": 36,
+        "y": 540,
+        "w": 180,
+        "h": 120
+      },
+      "aspect": 1.5,
+      "palette": [
+        {
+          "hex": "#bd4c2c",
+          "coverage": 1
+        }
+      ],
+      "detail": {
+        "energy": 2.5692
+      },
+      "medium": "raster",
+      "plate": "assets/plates/terracotta-texture.png",
+      "text": null
+    },
+    {
+      "id": "story-year",
+      "kind": "text",
+      "note": "bold cream retro display numerals 1954 with warm shadow",
+      "grid": null,
+      "box": {
+        "x": 0.2292,
+        "y": 0.7063,
+        "w": 0.2113,
+        "h": 0.164
+      },
+      "px": {
+        "x": 308,
+        "y": 534,
+        "w": 284,
+        "h": 124
+      },
+      "aspect": 2.2903,
+      "palette": [
+        {
+          "hex": "#f8e8d8",
+          "coverage": 0.4574
+        },
+        {
+          "hex": "#c34e2e",
+          "coverage": 0.387
+        },
+        {
+          "hex": "#e8a542",
+          "coverage": 0.1035
+        },
+        {
+          "hex": "#c97030",
+          "coverage": 0.0276
+        },
+        {
+          "hex": "#ab5839",
+          "coverage": 0.0245
+        }
+      ],
+      "detail": {
+        "energy": 23.5073
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-12-13T23:30:12.029Z",
+        "note": "no separable lettering in the crop; size by the region box"
+      }
+    },
+    {
+      "id": "story-heading",
+      "kind": "text",
+      "note": "two-line cream editorial heading Siete décadas de fuerza y comunidad",
+      "grid": null,
+      "box": {
+        "x": 0.5089,
+        "y": 0.7063,
+        "w": 0.1786,
+        "h": 0.0661
+      },
+      "px": {
+        "x": 684,
+        "y": 534,
+        "w": 240,
+        "h": 50
+      },
+      "aspect": 4.8,
+      "palette": [
+        {
+          "hex": "#c54e2f",
+          "coverage": 0.6679
+        },
+        {
+          "hex": "#f7dfcb",
+          "coverage": 0.123
+        },
+        {
+          "hex": "#ab5138",
+          "coverage": 0.106
+        },
+        {
+          "hex": "#e4af97",
+          "coverage": 0.053
+        },
+        {
+          "hex": "#ca8369",
+          "coverage": 0.0501
+        }
+      ],
+      "detail": {
+        "energy": 38.1775
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 30,
+          "capHeightPx": 15.8,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6274,
+          "advTall": 0.6274,
+          "advX": 0.6074,
+          "gap": 0.0941,
+          "xRatio": 0.7284,
+          "stemW": 0.204,
+          "contrast": 1.1838,
+          "serif": 0.5573,
+          "densTall": 0.5771,
+          "densX": 0.6632,
+          "weight": 0.5771
+        },
+        "widthClass": "normal",
+        "weightClass": "bold",
+        "chosen": {
+          "family": "Salsa",
+          "weight": 400,
+          "fontSizePx": 22,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 29,
+            "capHeightPx": 16.1,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.6199,
+            "advTall": 0.6509,
+            "advX": 0.6199,
+            "gap": 0.093,
+            "xRatio": 0.6892,
+            "stemW": 0.1835,
+            "contrast": 1.2318,
+            "serif": 1.1186,
+            "densTall": 0.5252,
+            "densX": 0.6499,
+            "weight": 0.5252
+          },
+          "stamp": "03259e637ce3"
+        }
+      }
+    },
+    {
+      "id": "story-col-1",
+      "kind": "text",
+      "note": "first editorial paragraph column on terracotta band",
+      "grid": null,
+      "box": {
+        "x": 0.5089,
+        "y": 0.7937,
+        "w": 0.125,
+        "h": 0.1005
+      },
+      "px": {
+        "x": 684,
+        "y": 600,
+        "w": 168,
+        "h": 76
+      },
+      "aspect": 2.2105,
+      "palette": [
+        {
+          "hex": "#c24f2f",
+          "coverage": 0.694
+        },
+        {
+          "hex": "#b16146",
+          "coverage": 0.1284
+        },
+        {
+          "hex": "#f6ba9e",
+          "coverage": 0.0965
+        },
+        {
+          "hex": "#e09179",
+          "coverage": 0.0749
+        },
+        {
+          "hex": "#f8d8bd",
+          "coverage": 0.0062
+        }
+      ],
+      "detail": {
+        "energy": 28.0012
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 5,
+          "glyphs": 78,
+          "capHeightPx": 8.3,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6823,
+          "advTall": 0.6484,
+          "advX": 0.7841,
+          "gap": 0.0406,
+          "xRatio": 0.7703,
+          "stemW": 0.2221,
+          "contrast": 1.1555,
+          "serif": 0.5083,
+          "densTall": 0.5888,
+          "densX": 0.6582,
+          "weight": 0.5888
+        },
+        "widthClass": "wide",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "story-col-2",
+      "kind": "text",
+      "note": "second editorial paragraph column on terracotta band",
+      "grid": null,
+      "box": {
+        "x": 0.6443,
+        "y": 0.7937,
+        "w": 0.125,
+        "h": 0.1005
+      },
+      "px": {
+        "x": 866,
+        "y": 600,
+        "w": 168,
+        "h": 76
+      },
+      "aspect": 2.2105,
+      "palette": [
+        {
+          "hex": "#c14e2f",
+          "coverage": 0.7099
+        },
+        {
+          "hex": "#aa5b42",
+          "coverage": 0.1075
+        },
+        {
+          "hex": "#f6b79d",
+          "coverage": 0.0924
+        },
+        {
+          "hex": "#d2866e",
+          "coverage": 0.0848
+        },
+        {
+          "hex": "#f8dac0",
+          "coverage": 0.0055
+        }
+      ],
+      "detail": {
+        "energy": 25.7228
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 5,
+          "glyphs": 63,
+          "capHeightPx": 8.4,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6954,
+          "advTall": 0.958,
+          "advX": 0.6686,
+          "gap": 0.0605,
+          "xRatio": 0.7694,
+          "stemW": 0.2247,
+          "contrast": 1.1801,
+          "serif": 0.298,
+          "densTall": 0.5729,
+          "densX": 0.6885,
+          "weight": 0.5729
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "floorplan-peek",
+      "kind": "plate",
+      "note": "forest-green architectural floorplan section preview peeking below torn paper",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.2321,
+        "y": 0.9233,
+        "w": 0.5357,
+        "h": 0.0767
+      },
+      "px": {
+        "x": 312,
+        "y": 698,
+        "w": 720,
+        "h": 58
+      },
+      "aspect": 12.4138,
+      "palette": [
+        {
+          "hex": "#203828",
+          "coverage": 0.7856
+        },
+        {
+          "hex": "#a3ab98",
+          "coverage": 0.0852
+        },
+        {
+          "hex": "#ece9d3",
+          "coverage": 0.0608
+        },
+        {
+          "hex": "#4e5a49",
+          "coverage": 0.0396
+        },
+        {
+          "hex": "#7a8774",
+          "coverage": 0.0288
+        }
+      ],
+      "detail": {
+        "energy": 28.7511
+      },
+      "medium": "raster",
+      "plate": "assets/plates/floorplan-peek.png",
+      "text": null
+    }
+  ],
+  "compSha256": "06951bcb87581003116974600d492d8eb76acbe3017bbeca3f945a6e2c3c241c",
+  "regionsSource": {
+    "path": ".impeccable/build/regions.json",
+    "sha256": "78749ec6343004dfffceb8483219444b6d4bea80de7e9202ef7919efdd689e5d"
+  }
+}

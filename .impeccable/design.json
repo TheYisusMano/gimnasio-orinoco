@@ -1,0 +1,33 @@
+{
+  "project": "Gimnasio Orinoco",
+  "founded": 1954,
+  "mode": "persuade-experience",
+  "palette": {
+    "paper": "#f6e8d7",
+    "paperCard": "#fff6ea",
+    "terracotta": "#ad3d1e",
+    "terracottaBtn": "#a6391b",
+    "ochre": "#e49a44",
+    "pine": "#192d21",
+    "pineFloor": "#1f3526",
+    "pineInk": "#1e2314",
+    "cream": "#f5e6d6"
+  },
+  "typography": {
+    "display": "Titan One",
+    "editorial": "Bree Serif",
+    "condensed": "Barlow Condensed",
+    "body": "Archivo"
+  },
+  "motion": {
+    "libraries": ["gsap", "@gsap/react", "lenis"],
+    "reducedMotionRespect": true
+  },
+  "pendingOwnerInputs": [
+    "Número oficial de WhatsApp",
+    "Dirección exacta y foto de fachada",
+    "Horarios completos de apertura",
+    "Fotos de Tren Superior, Recepción y Baños",
+    "Nombres/perfiles de atletas destacados si se desea sumarlos"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "draft": false,
+  "regions": [
+    {
+      "id": "paper-texture",
+      "kind": "texture",
+      "pixelBox": { "x": 36, "y": 14, "w": 180, "h": 48 },
+      "note": "warm aged cream paper surface texture of the top bar"
+    },
+    {
+      "id": "brand-emblem",
+      "kind": "plate",
+      "bleed": true,
+      "pixelBox": { "x": 300, "y": 14, "w": 64, "h": 58 },
+      "note": "monochrome terracotta barbell and laurel emblem of Gimnasio Orinoco"
+    },
+    {
+      "id": "brand-wordmark",
+      "kind": "text",
+      "pixelBox": { "x": 362, "y": 23, "w": 96, "h": 42 },
+      "note": "stacked bold terracotta wordmark Gimnasio Orinoco"
+    },
+    {
+      "id": "nav-club",
+      "kind": "control",
+      "reviewGroup": "header-nav",
+      "pixelBox": { "x": 514, "y": 31, "w": 62, "h": 27 },
+      "note": "bordered rectangular nav button EL CLUB"
+    },
+    {
+      "id": "nav-recorrido",
+      "kind": "control",
+      "reviewGroup": "header-nav",
+      "pixelBox": { "x": 584, "y": 31, "w": 82, "h": 27 },
+      "note": "bordered rectangular nav button RECORRIDO"
+    },
+    {
+      "id": "nav-tabata",
+      "kind": "control",
+      "reviewGroup": "header-nav",
+      "pixelBox": { "x": 674, "y": 31, "w": 82, "h": 27 },
+      "note": "bordered rectangular nav button TABATA 6 PM"
+    },
+    {
+      "id": "nav-tarifas",
+      "kind": "control",
+      "reviewGroup": "header-nav",
+      "pixelBox": { "x": 764, "y": 31, "w": 62, "h": 27 },
+      "note": "bordered rectangular nav button TARIFAS"
+    },
+    {
+      "id": "nav-whatsapp",
+      "kind": "control",
+      "pixelBox": { "x": 948, "y": 29, "w": 82, "h": 31 },
+      "note": "solid deep forest green WhatsApp button in header"
+    },
+    {
+      "id": "hero-photo",
+      "kind": "image",
+      "bleed": true,
+      "pixelBox": { "x": 0, "y": 82, "w": 1344, "h": 414 },
+      "note": "wide 35mm sunlit analog photograph of athletes training on green turf inside classic iron gym"
+    },
+    {
+      "id": "hero-since",
+      "kind": "text",
+      "pixelBox": { "x": 624, "y": 124, "w": 98, "h": 20 },
+      "note": "tracked dark label DESDE 1954 above hero title"
+    },
+    {
+      "id": "hero-title",
+      "kind": "text",
+      "pixelBox": { "x": 418, "y": 152, "w": 508, "h": 106 },
+      "note": "bold cream retro display heading ORINOCO with warm shadow"
+    },
+    {
+      "id": "hero-subcopy",
+      "kind": "text",
+      "pixelBox": { "x": 308, "y": 389, "w": 330, "h": 42 },
+      "note": "crisp cream two-line promise about classic iron, Coach Carlos and Tabata 6:00 PM from $20/mo"
+    },
+    {
+      "id": "hero-cta",
+      "kind": "control",
+      "pixelBox": { "x": 309, "y": 444, "w": 150, "h": 31 },
+      "note": "solid burnt terracotta primary button Escribir por WhatsApp"
+    },
+    {
+      "id": "terracotta-texture",
+      "kind": "texture",
+      "pixelBox": { "x": 36, "y": 540, "w": 180, "h": 120 },
+      "note": "burnt terracotta matte paper texture of the 1954 story band"
+    },
+    {
+      "id": "story-year",
+      "kind": "text",
+      "pixelBox": { "x": 308, "y": 534, "w": 284, "h": 124 },
+      "note": "bold cream retro display numerals 1954 with warm shadow"
+    },
+    {
+      "id": "story-heading",
+      "kind": "text",
+      "pixelBox": { "x": 684, "y": 534, "w": 240, "h": 50 },
+      "note": "two-line cream editorial heading Siete décadas de fuerza y comunidad"
+    },
+    {
+      "id": "story-col-1",
+      "kind": "text",
+      "pixelBox": { "x": 684, "y": 600, "w": 168, "h": 76 },
+      "note": "first editorial paragraph column on terracotta band"
+    },
+    {
+      "id": "story-col-2",
+      "kind": "text",
+      "pixelBox": { "x": 866, "y": 600, "w": 168, "h": 76 },
+      "note": "second editorial paragraph column on terracotta band"
+    },
+    {
+      "id": "floorplan-peek",
+      "kind": "plate",
+      "bleed": true,
+      "pixelBox": { "x": 312, "y": 698, "w": 720, "h": 58 },
+      "note": "forest-green architectural floorplan section preview peeking below torn paper"
+    }
+  ]
+}
